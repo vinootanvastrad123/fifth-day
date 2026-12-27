@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+       <style>
+        body{
+            margin: 0;
+            font-family: Arial;
+        }
+            .main{
+                margin-top: 50px;
+                display: flex;
+                gap: 90px;
+                justify-content: center;
+                text-align: center;
+            }
+            .sub_basic{
+                transition: 1.0s;
+                background-color: rgb(255, 254, 253);
+                width: 250px;
+                height: 200px;
+                border: solid black;
+                border-radius: 20px;
+                box-shadow: 0 5px 10px gray;
+                border-top:6px solid gray;
+            }
+            .sub_standard{
+                transition: 1.0s;
+                background-color: rgb(250, 250, 249);
+                width: 250px;
+                height: 200px;
+                border: solid black;
+                border-radius: 20px;
+                 border-top:6px solid rgb(5, 206, 242);
+            }
+            .sub_premium{
+                transition: 1.0s;
+                background-color: rgb(253, 253, 252);
+                width: 250px;
+                height: 200px;
+                border: solid black;
+                border-radius: 20px;
+                 border-top:6px solid rgb(171, 12, 12);
+            }
+            .sub_basic:hover{
+                transform: translateY(-20px);
+                box-shadow: lightgray;
+            }
+            .sub_standard:hover{
+                 transform: translateY(-20px);
+            }
+            .sub_premium:hover{
+                 transform: translateY(-20px);
+            }
+            button{
+                background-color: blue;
+                color: aliceblue;
+                border-radius: 10px;
+                padding: 10px 20px;
+                border: none;
+            }
+            button:hover{
+                background-color: rgb(212, 241, 232);
+                color: rgb(0, 0, 0);
+            }
+            @media(max-width:500px){
+                .main{
+                    flex-direction: column;
+                    text-align: center;
+                }
+            }
+       </style>
+</head>
+<body>
+    <h1 style="text-align: center;">Our Courses</h1>
+    <div class="main">
+        <div class="sub_basic">
+            <h2>Basic</h2>
+            <p>₹999</p>
+            <p>HTML</p> <br>
+            <button>Enroll</button>
+        </div>
+        <div class="sub_standard">
+            <h2>standard</h2>
+            <p>₹1,999</p>
+            <p>HTML+CSS</p><br>
+
+            <button>Enroll</button>
+        </div>
+        <div class="sub_premium">
+            <h2>Premium</h2>
+            <p>₹2,999</p>
+            <p>HTML+CSS+JS</p><br>
+            <button>Enroll</button>
+        </div>
+    </div>
+</body>
+</html>
